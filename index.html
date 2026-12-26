@@ -3,7 +3,7 @@
 <title>Жанкозы, портфолио</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Видео, постеры, 3D и игры с помощью ИИ. Астана.">
-<meta property="og:title" content="Жанкозы, портфолио"><meta property="og:image" content="https://zhank478.github.io/portfolio/1914.jpg"><meta property="og:url" content="https://zhank478.github.io/portfolio/"><meta property="og:description" content="Видео, постеры, 3D и игры с помощью ИИ. Астана.">
+<meta property="og:title" content="Жанкозы, портфолио"><meta property="og:image" content="https://zhank478.github.io/portfolio/khan2.jpg"><meta property="og:url" content="https://zhank478.github.io/portfolio/"><meta property="og:description" content="Видео, постеры, 3D и игры с помощью ИИ. Астана.">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Unbounded:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--dark:#221816;--gold:#f0b64a;--sea:#0f3730;--red:#8f1a17;--paper:#fff}
@@ -22,18 +22,31 @@ a{color:inherit}img,video{display:block;width:100%;height:auto}
 </style></head><body>
 
 <style>
-header{padding-bottom:0}
-.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:end}
-.hero>div{padding-bottom:clamp(36px,6vw,84px)}.hero p{font-size:19px}
-@media(max-width:640px){.hero{grid-template-columns:1fr}.hero>div{padding-bottom:8px}}
+.hero{display:grid;grid-template-columns:1.1fr minmax(0,480px);gap:clamp(20px,4vw,56px);align-items:center}
+.hero video{border-radius:8px;aspect-ratio:4/5;object-fit:cover}.hero p{font-size:19px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero h1{font-size:30px}}
 </style>
 <header><div class="in hero">
-<div><h1>Делаю видео, постеры, 3D и игры с помощью ИИ</h1>
+<div><h1>Делаю рекламные ролики, постеры и 3D с помощью ИИ</h1>
 <p>Меня зовут Жанкозы, мне 22, живу в Астане. Казахский родной, русский свободно</p>
-<p><a class="btn" href="https://t.me/zhan477">Написать в Telegram</a><a class="btn line" href="#postery">Постеры</a></p>
-<p><small>Это 3D-фигура, образ хана Золотой Орды. Одежду собирал по историческим источникам, лицо придумано</small></p></div>
-<video src="khan.mp4" poster="khan.jpg" autoplay muted loop playsinline aria-label="Фигура хана медленно поворачивается"></video>
+<p><a class="btn" href="https://t.me/zhan477">Написать в Telegram</a><a class="btn line" href="#roliki">Смотреть ролики</a></p>
+<p><small>Это 3D-модель, образ хана Золотой Орды. Он дышит, моргает и смотрит по сторонам. Одежду собирал по историческим источникам, лицо придумано</small></p></div>
+<video src="khan2.mp4" poster="khan2.jpg" autoplay muted loop playsinline aria-label="Хан моргает и переводит взгляд"></video>
 </div></header>
+
+<style>
+#roliki{background:var(--gold);color:#221816}
+.reel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:26px 0 16px}
+.reel button{all:unset;cursor:pointer;display:block;border-radius:8px;overflow:hidden;background:#221816}.reel button:focus-visible{outline:3px solid #221816;outline-offset:3px}
+.reel video{aspect-ratio:9/16;object-fit:cover}
+@media(max-width:900px){.reel{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.reel{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+<section id="roliki"><div class="in">
+<h2>Рекламные ролики на 7–9 секунд</h2>
+<p>Для Reels, TikTok и Stories. Нажмите на любой, он откроется со звуком</p>
+<div class="reel" id="reel"></div>
+<small>Это примеры работ. Заведения и цены придуманы</small>
+</div></section>
 
 <style>#video{background:var(--sea)}#video video{border-radius:8px;margin:22px 0 14px;background:#000}</style>
 <section id="video"><div class="in">
@@ -64,7 +77,7 @@ header{padding-bottom:0}
 .wall button{all:unset;cursor:zoom-in;display:block;box-shadow:0 2px 14px #0002}.wall button:focus-visible{outline:3px solid #8f1a17;outline-offset:3px}
 @media(max-width:760px){.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 dialog{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto}dialog::backdrop{background:#120c0be6}
-dialog img{width:auto;max-width:94vw;max-height:88dvh}dialog button{display:block;margin:0 0 8px auto;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#fff;color:#1c1715;font:500 16px "Golos Text",sans-serif;cursor:pointer}
+dialog img,dialog video{width:auto;max-width:94vw;max-height:86dvh}dialog button{display:block;margin:0 0 8px auto;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#fff;color:#1c1715;font:500 16px "Golos Text",sans-serif;cursor:pointer}
 </style>
 <section id="postery"><div class="in">
 <h2>Постеры для кафе, салонов и магазинов</h2>
@@ -73,6 +86,7 @@ dialog img{width:auto;max-width:94vw;max-height:88dvh}dialog button{display:bloc
 <small>Это примеры работ. Заведения и цены придуманы, часть картинок сделана с помощью ИИ</small>
 </div></section>
 <dialog id="big"><button id="close">Закрыть</button><img alt=""></dialog>
+<dialog id="play"><button>Закрыть</button><video controls loop playsinline></video></dialog>
 
 <style>
 #igry{background:#14110f}
@@ -98,5 +112,13 @@ const w=document.getElementById('wall'),d=document.getElementById('big'),im=d.qu
 w.innerHTML=P.map(([f,t])=>`<button data-f="${f}" aria-label="${t}, открыть крупно"><img src="p-${f}.jpg" alt="Постер: ${t}" width="800" height="1000" loading="lazy"></button>`).join('');
 w.onclick=e=>{const b=e.target.closest('button');if(!b)return;im.src=`p-${b.dataset.f}.jpg`;im.alt=b.querySelector('img').alt;d.showModal()};
 d.onclick=()=>d.close();
+const V=[['pekarnya','Пекарня'],['obuv','Зимняя обувь'],['burger','Бургерная'],['krossovki','Чистка кроссовок'],['tort','Торты на заказ'],['stolovaya','Столовая'],['lagman','Лагман'],['katok','Каток'],['stomatologiya','Детская стоматология'],['barbershop','Барбершоп']];
+const g=document.getElementById('reel'),q=document.getElementById('play'),pv=q.querySelector('video');
+g.innerHTML=V.map(([f,t])=>`<button data-f="${f}" aria-label="${t}, смотреть со звуком"><video poster="v-${f}.jpg" data-src="v-${f}.mp4" muted loop playsinline preload="none"></video></button>`).join('');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on&&!calm){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+g.querySelectorAll('video').forEach(v=>{v.muted=true;seen.observe(v)});
+g.onclick=e=>{const b=e.target.closest('button');if(!b)return;pv.src=`v-${b.dataset.f}.mp4`;q.showModal();pv.play().catch(()=>{})};
+q.onclick=e=>{if(e.target!==pv)q.close()};q.onclose=()=>pv.pause();
 }</script>
 </body></html>
